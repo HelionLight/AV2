@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1",
+    "nome": "Admin",
+    "telefone": "123456789",
+    "endereco": "Rua Admin",
+    "usuario": "admin",
+    "senha": "admin",
+    "nivelPermissao": "ADMINISTRADOR"
+  }
+]

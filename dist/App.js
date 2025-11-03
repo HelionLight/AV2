@@ -1,0 +1,25 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Login from './components/Login';
+import Dashboard from './components/Dashboard';
+import AeronaveList from './components/AeronaveList';
+import AeronaveForm from './components/AeronaveForm';
+import PecaList from './components/PecaList';
+import PecaForm from './components/PecaForm';
+import EtapaList from './components/EtapaList';
+import EtapaForm from './components/EtapaForm';
+import FuncionarioList from './components/FuncionarioList';
+import FuncionarioForm from './components/FuncionarioForm';
+import TesteList from './components/TesteList';
+import TesteForm from './components/TesteForm';
+import Relatorio from './components/Relatorio';
+import AssociarPecaAeronave from './components/AssociarPecaAeronave';
+import AssociarEtapaAeronave from './components/AssociarEtapaAeronave';
+import AssociarFuncionarioEtapa from './components/AssociarFuncionarioEtapa';
+import AssociarTesteAeronave from './components/AssociarTesteAeronave';
+import AtualizarStatusPeca from './components/AtualizarStatusPeca';
+import GerenciarEtapa from './components/GerenciarEtapa';
+const App = () => {
+    return (_jsx(Router, { children: _jsx("div", { className: "App", children: _jsxs(Routes, { children: [_jsx(Route, { path: "/", element: _jsx(Login, {}) }), _jsx(Route, { path: "/dashboard", element: _jsx(Dashboard, {}) }), _jsx(Route, { path: "/aeronaves", element: _jsx(AeronaveList, {}) }), _jsx(Route, { path: "/aeronaves/novo", element: _jsx(AeronaveForm, {}) }), _jsx(Route, { path: "/aeronaves/editar/:codigo", element: _jsx(AeronaveForm, {}) }), _jsx(Route, { path: "/pecas", element: _jsx(PecaList, {}) }), _jsx(Route, { path: "/pecas/novo", element: _jsx(PecaForm, {}) }), _jsx(Route, { path: "/pecas/editar/:nome/:fornecedor", element: _jsx(PecaForm, {}) }), _jsx(Route, { path: "/etapas", element: _jsx(EtapaList, {}) }), _jsx(Route, { path: "/etapas/novo", element: _jsx(EtapaForm, {}) }), _jsx(Route, { path: "/etapas/editar/:nome", element: _jsx(EtapaForm, {}) }), _jsx(Route, { path: "/funcionarios", element: _jsx(FuncionarioList, {}) }), _jsx(Route, { path: "/funcionarios/novo", element: _jsx(FuncionarioForm, {}) }), _jsx(Route, { path: "/funcionarios/editar/:usuario", element: _jsx(FuncionarioForm, {}) }), _jsx(Route, { path: "/testes", element: _jsx(TesteList, {}) }), _jsx(Route, { path: "/testes/novo", element: _jsx(TesteForm, {}) }), _jsx(Route, { path: "/testes/editar/:index", element: _jsx(TesteForm, {}) }), _jsx(Route, { path: "/associar-peca-aeronave", element: _jsx(AssociarPecaAeronave, {}) }), _jsx(Route, { path: "/associar-etapa-aeronave", element: _jsx(AssociarEtapaAeronave, {}) }), _jsx(Route, { path: "/associar-funcionario-etapa", element: _jsx(AssociarFuncionarioEtapa, {}) }), _jsx(Route, { path: "/associar-teste-aeronave", element: _jsx(AssociarTesteAeronave, {}) }), _jsx(Route, { path: "/atualizar-status-peca", element: _jsx(AtualizarStatusPeca, {}) }), _jsx(Route, { path: "/gerenciar-etapa", element: _jsx(GerenciarEtapa, {}) }), _jsx(Route, { path: "/relatorio", element: _jsx(Relatorio, {}) })] }) }) }));
+};
+export default App;
