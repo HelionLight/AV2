@@ -1,0 +1,12 @@
+[
+  {
+    "codigo": "1",
+    "modelo": "b22",
+    "tipo": "MILITAR",
+    "capacidade": 14,
+    "alcance": 20,
+    "pecas": [],
+    "etapas": [],
+    "testes": []
+  }
+]

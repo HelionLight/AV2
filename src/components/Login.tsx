@@ -8,48 +8,29 @@ const Login: React.FC = () => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    // Load initial data if not present
+    // Load funcionarios data if not present
     if (!localStorage.getItem('funcionarios')) {
-      const initialFuncionarios = [
-        {
-          id: '1',
-          nome: 'Admin',
-          telefone: '123456789',
-          endereco: 'Rua Admin',
-          usuario: 'admin',
-          senha: 'admin',
-          nivelPermissao: 'ADMINISTRADOR'
-        }
-      ];
-      localStorage.setItem('funcionarios', JSON.stringify(initialFuncionarios, null, 2));
-    }
-    if (!localStorage.getItem('aeronaves')) {
-      const initialAeronaves = [
-        {
-          codigo: '1',
-          modelo: 'b22',
-          tipo: 'MILITAR',
-          capacidade: 14,
-          alcance: 20,
-          pecas: [],
-          etapas: [],
-          testes: []
-        }
-      ];
-      localStorage.setItem('aeronaves', JSON.stringify(initialAeronaves, null, 2));
-    }
-    // Add empty arrays for other entities if needed
-    if (!localStorage.getItem('pecas')) {
-      localStorage.setItem('pecas', JSON.stringify([], null, 2));
-    }
-    if (!localStorage.getItem('etapas')) {
-      localStorage.setItem('etapas', JSON.stringify([], null, 2));
-    }
-    if (!localStorage.getItem('testes')) {
-      localStorage.setItem('testes', JSON.stringify([], null, 2));
-    }
-    if (!localStorage.getItem('relatorios')) {
-      localStorage.setItem('relatorios', JSON.stringify([], null, 2));
+      fetch('/data/funcionarios.json')
+        .then(response => response.json())
+        .then(data => {
+          localStorage.setItem('funcionarios', JSON.stringify(data, null, 2));
+        })
+        .catch(error => {
+          console.error('Error loading funcionarios:', error);
+          // Fallback to hardcoded data
+          const initialFuncionarios = [
+            {
+              id: '1',
+              nome: 'Admin',
+              telefone: '123456789',
+              endereco: 'Rua Admin',
+              usuario: 'admin',
+              senha: 'admin',
+              nivelPermissao: 'ADMINISTRADOR'
+            }
+          ];
+          localStorage.setItem('funcionarios', JSON.stringify(initialFuncionarios, null, 2));
+        });
     }
   }, []);
 
